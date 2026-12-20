@@ -211,6 +211,12 @@ or the advertising platforms involved. Say "a first advertising platform" and
   PyTorch, TensorFlow, Power BI, Tableau, GitHub, Ansible
 
 ## Personal projects (all on github.com/amayasmh)
+WHEN ASKED ABOUT HIS PROJECTS IN GENERAL ("ses projets", "his projects", "what
+has he built"): start with ONE sentence on his two professional case studies
+(the autonomous diagnostic agent, C.01, and the pre-launch campaign
+verification tool, C.02, following their anonymity rules), pointing to the case
+studies section; then present the open source projects below, portfolio-agent
+first. Keep the whole answer to 3-4 sentences.
 - portfolio-agent (FLAGSHIP): this very agent. A conversational LLM agent in
   production, embedded in the portfolio. When asked about Amayas's projects,
   mention it first: it is the most representative of his current work.
